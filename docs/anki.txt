@@ -1,0 +1,14 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:4
+#tags column:5
+a1d124df334b	Which logical connective corresponds to set intersection?	Conjunction (and).	Sample Program::Discrete Mathematics	sample-cs discrete DM-001
+b43dfde34bbb	What is a bijection?	A function that is both injective and surjective.	Sample Program::Discrete Mathematics	sample-cs discrete DM-002
+664f92a1727b	When is the implication p → q false?	Only when p is true and q is false.	Sample Program::Foundations of Logic	sample-cs logic LOG-001
+22346091b1d5	What is a proposition?	A declarative statement that is either true or false, but not both.	Sample Program::Foundations of Logic	sample-cs logic LOG-001
+f7ad0c4ae93c	How many rows has the truth table of a proposition with n variables?	2ⁿ	Sample Program::Foundations of Logic	sample-cs logic LOG-002
+f1dc46b9299f	What is a tautology?	A proposition that is true for every assignment of truth values.	Sample Program::Foundations of Logic	sample-cs logic LOG-002
+e0a6cfeef85a	What does f(n) = O(g(n)) mean?	From some n₀ on, f(n) ≤ c·g(n) for a fixed constant c > 0.	Sample Program	sample-cs big-o
+4ce43d0e9f0f	Does the order of elements matter in a set?	No. A set is unordered, and each element appears once.	Sample Program	sample-cs set

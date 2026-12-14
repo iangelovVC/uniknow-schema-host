@@ -1,0 +1,37 @@
+{
+  "id": "sample-cs",
+  "title": "Sample Program – Knowledge Schema",
+  "shortTitle": "Sample Program",
+  "tagline": "A tiny example dataset for **uniknow-schema-host**: three courses, a few lessons and concepts. Replace the `content/` folder with your own subject.",
+  "lang": "en",
+  "locale": "en-GB",
+  "strings": "en",
+  "stringOverrides": {},
+  "repo": "iangelovVC/uniknow-schema-host",
+  "branch": "main",
+  "contentDir": "content/",
+  "periodsPerGroup": 2,
+  "groups": 2,
+  "types": {
+    "theorem": { "label": "Theorem", "plural": "Theorems", "color": "#0f7c86", "dark": "#5cc8d0" }
+  },
+  "idDisplay": {},
+  "disclaimer": {
+    "title": "Example content",
+    "short": "Not a real curriculum",
+    "text": "This is sample data that shows how the template works. It is not an official curriculum. Notes written with AI help must be checked against the sources before anyone relies on them. [[how-it-was-made|How this site is made]]"
+  },
+  "home": {
+    "notes": [
+      "Lessons marked **draft** are unchecked notes; **verified** means checked against the listed sources.",
+      "Each page has a rating bar: suggestions open on GitHub, or are stored for owner review when the page runs as a Claude artifact."
+    ]
+  },
+  "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+  "sourceLinks": [
+    ["Google Books", "https://www.google.com/search?tbm=bks&q={q}"],
+    ["WorldCat", "https://search.worldcat.org/search?q={q}"],
+    ["Open Library", "https://openlibrary.org/search?q={q}"]
+  ],
+  "features": { "feedback": true, "flashcards": true, "rsvp": true, "video": true, "map": true, "network": true, "bookmarks": true }
+}
